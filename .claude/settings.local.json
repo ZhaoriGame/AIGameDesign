@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(rm -rf /Users/zhaori/Desktop/AIWorkSpace/AIGameDesign/project/Client_P1/Packages/Unity-Skills)",
+      "Bash(rm -rf /Users/zhaori/Desktop/AIWorkSpace/AIGameDesign/.git/modules/project)",
+      "Bash(export https_proxy=http://127.0.0.1:7890)",
+      "Bash(export http_proxy=http://127.0.0.1:7890)",
+      "Bash(git submodule *)"
+    ]
+  }
+}
