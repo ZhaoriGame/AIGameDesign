@@ -8,6 +8,13 @@
 [Uu]ser[Ss]ettings/
 [Uu]nityGenerated/
 
+# Local environment and logs
+.env
+.env.*
+coverage/
+*.log
+logs/
+
 # IDE / Editor
 .idea/
 .vs/
